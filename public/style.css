@@ -38,3 +38,5 @@ dialog .row { display:flex; gap:.5rem; justify-content:flex-end; margin-top:1rem
 table { width:100%; border-collapse:collapse; font-size:.92rem; }
 th, td { text-align:left; padding:.55rem .6rem; border-bottom:1px solid var(--line); white-space:nowrap; }
 th { background:#f1f3f9; }
+select { width:100%; padding:.6rem .7rem; border:1px solid var(--line); border-radius:8px; font:inherit; background:#fff; }
+select.invalid { border-color:var(--bad); background:#fff5f5; }
