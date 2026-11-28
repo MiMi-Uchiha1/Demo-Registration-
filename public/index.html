@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Demo Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Project Demo Registration</h1>
+    <nav><a class="active" href="index.html">Register</a><a href="students.html">Registered students</a></nav>
+  </header>
+  <main>
+    <section class="card">
+      <h2>Available time slots</h2>
+      <ul class="slots" id="slots"><li>Loading…</li></ul>
+    </section>
+
+    <section class="card">
+      <h2>Register</h2>
+      <div id="msg" class="msg" role="status"></div>
+      <form id="form" novalidate>
+        <div class="grid">
+          <div><label for="id">Student ID</label><input id="id" name="id" type="text" inputmode="numeric" maxlength="8" placeholder="12345678"><div class="err" data-for="id"></div></div>
+          <div><label for="email">Email</label><input id="email" name="email" type="email" placeholder="name@example.com"><div class="err" data-for="email"></div></div>
+          <div><label for="firstName">First name</label><input id="firstName" name="firstName" type="text"><div class="err" data-for="firstName"></div></div>
+          <div><label for="lastName">Last name</label><input id="lastName" name="lastName" type="text"><div class="err" data-for="lastName"></div></div>
+          <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="999-999-9999"><div class="err" data-for="phone"></div></div>
+          <div><label for="projectTitle">Project title</label><input id="projectTitle" name="projectTitle" type="text" maxlength="120"><div class="err" data-for="projectTitle"></div></div>
+          <div class="full"><div class="err" data-for="slotId"></div><span class="hint">Choose a time slot from the list above.</span></div>
+        </div>
+        <p><button type="submit" id="submit">Book my seat</button></p>
+      </form>
+    </section>
+  </main>
+
+  <dialog id="confirm">
+    <h2>Already registered</h2>
+    <p>This student ID is already registered. Do you want to move to the new time slot? You will be removed from your current one.</p>
+    <div class="row"><button class="secondary" id="no" type="button">Keep current</button><button id="yes" type="button">Yes, change it</button></div>
+  </dialog>
+
+  <script src="common.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
