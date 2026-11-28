@@ -13,11 +13,6 @@
   </header>
   <main>
     <section class="card">
-      <h2>Available time slots</h2>
-      <ul class="slots" id="slots"><li>Loading…</li></ul>
-    </section>
-
-    <section class="card">
       <h2>Register</h2>
       <div id="msg" class="msg" role="status"></div>
       <form id="form" novalidate>
@@ -28,7 +23,7 @@
           <div><label for="lastName">Last name</label><input id="lastName" name="lastName" type="text"><div class="err" data-for="lastName"></div></div>
           <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="999-999-9999"><div class="err" data-for="phone"></div></div>
           <div><label for="projectTitle">Project title</label><input id="projectTitle" name="projectTitle" type="text" maxlength="120"><div class="err" data-for="projectTitle"></div></div>
-          <div class="full"><div class="err" data-for="slotId"></div><span class="hint">Choose a time slot from the list above.</span></div>
+          <div class="full"><label for="slotId">Time slots available</label><select id="slotId" name="slotId"><option value="">Loading…</option></select><div class="err" data-for="slotId"></div></div>
         </div>
         <p><button type="submit" id="submit">Book my seat</button></p>
       </form>
